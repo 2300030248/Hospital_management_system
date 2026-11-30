@@ -1,16 +1,53 @@
-# React + Vite
+# Hospital Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based Hospital Management System frontend built using React, JavaScript, and CSS. The project provides a modular interface structure for organizing hospital-related information and management workflows.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React.js
+- JavaScript
+- CSS
+- Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project Structure
+- `src/components` – Reusable UI components
+- `src/pages` – Application pages
+- `src/assets` – Images and static assets
+- `App.jsx` – Main application component
+- `App.css` – Application styling
+- `index.css` – Global styles
 
-## React Compiler
+## Key Highlights
+- Component-based frontend architecture
+- Modular page organization
+- Reusable UI components
+- Organized styling and asset management
+- React-based user interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation & Setup
 
-## Expanding the ESLint configuration
+Clone the repository:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+\`\`\`bash
+git clone https://github.com/2300030248/Hospital_management_system.git
+\`\`\`
+
+Navigate to the project folder:
+
+\`\`\`bash
+cd Hospital_management_system
+\`\`\`
+
+Install dependencies:
+
+\`\`\`bash
+npm install
+\`\`\`
+
+Start the development server:
+
+\`\`\`bash
+npm run dev
+\`\`\`
+
+## Author
+Haritha Velagapudi
